@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1691903748",
+    "project_id": "codelab-mobile-6-b3d57",
+    "storage_bucket": "codelab-mobile-6-b3d57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1691903748:android:7ec148a657f26ce199d251",
+        "android_client_info": {
+          "package_name": "com.notificationapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTTUOGS729oVB3m9MVjtcKM7JueoPR6RU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
